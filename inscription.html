@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - Devenir la copine d'Arthur ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="hearts-background">
+                <i class="fas fa-heart heart-animation"></i>
+                <i class="fas fa-heart heart-animation"></i>
+                <i class="fas fa-heart heart-animation"></i>
+                <i class="fas fa-heart heart-animation"></i>
+                <i class="fas fa-heart heart-animation"></i>
+            </div>
+            
+            <h1><i class="fas fa-heart"></i> Formulaire de compatibilité <i class="fas fa-heart"></i></h1>
+            <p class="subtitle">✨ Remplissez ce formulaire pour que l'algorithme puisse analyser votre profil ✨</p>
+            <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Retour à l'accueil</a>
+        </header>
+        
+        <main>
+            <div class="form-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                    <div class="progress-step active"><span>1</span></div>
+                    <div class="progress-step"><span>2</span></div>
+                    <div class="progress-step"><span>3</span></div>
+                    <div class="progress-step"><span>4</span></div>
+                </div>
+                
+                <form id="inscriptionForm">
+                    <!-- Étape 1 -->
+                    <div class="form-step active" id="step1">
+                        <h2><i class="fas fa-user"></i> Informations personnelles</h2>
+                        <p class="step-description">L'algorithme a besoin de connaître les bases de votre profil</p>
+                        
+                        <div class="form-group">
+                            <label for="prenom"><i class="fas fa-signature"></i> Votre prénom *</label>
+                            <input type="text" id="prenom" name="prenom" required placeholder="Ex: Sophie">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="surnom"><i class="fas fa-user-tag"></i> Votre surnom (optionnel)</label>
+                            <input type="text" id="surnom" name="surnom" placeholder="Ex: Soph, So...">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="age"><i class="fas fa-birthday-cake"></i> Votre âge *</label>
+                            <input type="number" id="age" name="age" min="18" max="99" required placeholder="Ex: 25">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="ville"><i class="fas fa-map-marker-alt"></i> Ville de résidence *</label>
+                            <input type="text" id="ville" name="ville" required placeholder="Ex: Paris">
+                        </div>
+                        
+                        <button type="button" class="btn-next" data-next="step2">Suivant <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                    
+                    <!-- Étape 2 -->
+                    <div class="form-step" id="step2">
+                        <h2><i class="fas fa-heart"></i> Personnalité & Tempérament</h2>
+                        <p class="step-description">Aidez l'algorithme à comprendre votre caractère unique</p>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-brain"></i> Décrivez votre tempérament en 3 mots *</label>
+                            <div class="tags-input">
+                                <input type="text" id="temperament1" name="temperament1" required placeholder="Ex: Joyeuse">
+                                <input type="text" id="temperament2" name="temperament2" required placeholder="Ex: Créative">
+                                <input type="text" id="temperament3" name="temperament3" required placeholder="Ex: Aventurière">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-star"></i> Quelle est votre plus grande qualité ? *</label>
+                            <textarea id="qualite" name="qualite" required placeholder="Décrivez votre plus grande qualité..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-cloud-sun"></i> Vous êtes plutôt : *</label>
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="personnalite" value="introvertie" required>
+                                    <span class="radio-custom"></span>
+                                    <span>Introvertie <i class="fas fa-book"></i></span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="personnalite" value="extravertie">
+                                    <span class="radio-custom"></span>
+                                    <span>Extravertie <i class="fas fa-users"></i></span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="personnalite" value="ambivertie">
+                                    <span class="radio-custom"></span>
+                                    <span>Un peu des deux <i class="fas fa-balance-scale"></i></span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="button-group">
+                            <button type="button" class="btn-prev" data-prev="step1"><i class="fas fa-arrow-left"></i> Précédent</button>
+                            <button type="button" class="btn-next" data-next="step3">Suivant <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                    
+                    <!-- Étape 3 -->
+                    <div class="form-step" id="step3">
+                        <h2><i class="fas fa-gamepad"></i> Centres d'intérêt & Loisirs</h2>
+                        <p class="step-description">Ces informations aident à calculer votre compatibilité avec Arthur</p>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-heart"></i> Vos loisirs préférés *</label>
+                            <div class="hobbies-grid">
+                                <label class="hobby-option">
+                                    <input type="checkbox" name="loisirs" value="musique">
+                                    <div class="hobby-card">
+                                        <i class="fas fa-music"></i>
+                                        <span>Musique</span>
+                                    </div>
+                                </label>
+                                <label class="hobby-option">
+                                    <input type="checkbox" name="loisirs" value="sport">
+                                    <div class="hobby-card">
+                                        <i class="fas fa-running"></i>
+                                        <span>Sport</span>
+                                    </div>
+                                </label>
+                                <label class="hobby-option">
+                                    <input type="checkbox" name="loisirs" value="cinema">
+                                    <div class="hobby-card">
+                                        <i class="fas fa-film"></i>
+                                        <span>Cinéma</span>
+                                    </div>
+                                </label>
+                                <label class="hobby-option">
+                                    <input type="checkbox" name="loisirs" value="lecture">
+                                    <div class="hobby-card">
+                                        <i class="fas fa-book-open"></i>
+                                        <span>Lecture</span>
+                                    </div>
+                                </label>
+                                <label class="hobby-option">
+                                    <input type="checkbox" name="loisirs" value="cuisine">
+                                    <div class="hobby-card">
+                                        <i class="fas fa-utensils"></i>
+                                        <span>Cuisine</span>
+                                    </div>
+                                </label>
+                                <label class="hobby-option">
+                                    <input type="checkbox" name="loisirs" value="voyage">
+                                    <div class="hobby-card">
+                                        <i class="fas fa-plane"></i>
+                                        <span>Voyage</span>
+                                    </div>
+                                </label>
+                                <label class="hobby-option">
+                                    <input type="checkbox" name="loisirs" value="art">
+                                    <div class="hobby-card">
+                                        <i class="fas fa-palette"></i>
+                                        <span>Art</span>
+                                    </div>
+                                </label>
+                                <label class="hobby-option">
+                                    <input type="checkbox" name="loisirs" value="nature">
+                                    <div class="hobby-card">
+                                        <i class="fas fa-tree"></i>
+                                        <span>Nature</span>
+                                    </div>
+                                </label>
+                            </div>
+                            <p class="form-hint">Sélectionnez au moins 3 loisirs</p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="loisir-prefere"><i class="fas fa-crown"></i> Votre loisir préféré *</label>
+                            <input type="text" id="loisir-prefere" name="loisir-prefere" required placeholder="Ex: Piano, randonnée, peinture...">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="passion"><i class="fas fa-fire"></i> Votre plus grande passion *</label>
+                            <textarea id="passion" name="passion" required placeholder="Décrivez ce qui vous passionne dans la vie..."></textarea>
+                        </div>
+                        
+                        <div class="button-group">
+                            <button type="button" class="btn-prev" data-prev="step2"><i class="fas fa-arrow-left"></i> Précédent</button>
+                            <button type="button" class="btn-next" data-next="step4">Suivant <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                    
+                    <!-- Étape 4 -->
+                    <div class="form-step" id="step4">
+                        <h2><i class="fas fa-camera"></i> Photo & Finalisation</h2>
+                        <p class="step-description">Presque terminé ! Ajoutez votre photo et finalisez votre candidature</p>
+                        
+                        <div class="form-group">
+                            <label for="photo"><i class="fas fa-images"></i> Votre photo *</label>
+                            <div class="upload-area" id="uploadArea">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <p>Glissez-déposez votre photo ou <span class="browse-link">parcourez</span></p>
+                                <p class="upload-hint">Formats acceptés : JPG, PNG (max 5MB)</p>
+                                <input type="file" id="photo" name="photo" accept="image/*" required>
+                            </div>
+                            <div class="preview-container" id="previewContainer">
+                                <!-- L'aperçu de l'image sera inséré ici -->
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message"><i class="fas fa-comment-dots"></i> Message à Arthur (optionnel)</label>
+                            <textarea id="message" name="message" placeholder="Écrivez un message personnel à Arthur..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-option">
+                                <input type="checkbox" id="conditions" name="conditions" required>
+                                <span class="checkbox-custom"></span>
+                                <span>J'accepte que mon profil soit analysé par l'algorithme de compatibilité *</span>
+                            </label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-option">
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <span class="checkbox-custom"></span>
+                                <span>Je souhaite recevoir des mises à jour sur le processus de sélection</span>
+                            </label>
+                        </div>
+                        
+                        <div class="algorithm-analysis">
+                            <div class="algorithm-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="analysis-content">
+                                <p><strong>Analyse en temps réel :</strong> <span id="analysisText">En attente de vos informations...</span></p>
+                                <div class="compatibility-meter">
+                                    <div class="meter-fill" id="compatibilityFill"></div>
+                                    <span class="meter-text" id="compatibilityText">0% de compatibilité</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="button-group">
+                            <button type="button" class="btn-prev" data-prev="step3"><i class="fas fa-arrow-left"></i> Précédent</button>
+                            <button type="submit" class="btn-submit">
+                                <i class="fas fa-paper-plane"></i> Soumettre ma candidature
+                                <span class="btn-subtext">L'algorithme va analyser votre profil !</span>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+                
+                <div class="success-message" id="successMessage">
+                    <div class="success-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h2><i class="fas fa-check-circle"></i> Candidature envoyée avec succès !</h2>
+                    <p>Votre profil a été soumis à l'algorithme de compatibilité. Arthur recevra les résultats d'analyse dans les 48 heures.</p>
+                    <p class="success-details">Vous recevrez un email de confirmation avec votre score de compatibilité.</p>
+                    <div class="algorithm-final">
+                        <p><i class="fas fa-robot"></i> <strong>Message de l'algorithme :</strong> <span id="finalMessage">Merci pour votre candidature ! Je commence l'analyse de votre profil. Les résultats seront disponibles bientôt. ❤️</span></p>
+                    </div>
+                    <div class="success-actions">
+                        <a href="index.html" class="btn-primary">Retour à l'accueil</a>
+                        <button class="btn-secondary" id="newApplication">Nouvelle candidature</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="side-info">
+                <div class="info-card">
+                    <h3><i class="fas fa-info-circle"></i> Pourquoi ces informations ?</h3>
+                    <p>Notre algorithme analyse chaque détail pour calculer la compatibilité parfaite avec Arthur.</p>
+                    <ul>
+                        <li><i class="fas fa-heart"></i> <strong>Tempérament :</strong> Pour comprendre votre personnalité</li>
+                        <li><i class="fas fa-star"></i> <strong>Loisirs :</strong> Pour trouver des passions communes</li>
+                        <li><i class="fas fa-camera"></i> <strong>Photo :</strong> Pour une connexion visuelle</li>
+                    </ul>
+                </div>
+                
+                <div class="info-card">
+                    <h3><i class="fas fa-shield-alt"></i> Confidentialité</h3>
+                    <p>Vos données sont sécurisées et ne seront partagées qu'avec Arthur après sélection par l'algorithme.</p>
+                </div>
+                
+                <div class="info-card">
+                    <h3><i class="fas fa-tachometer-alt"></i> Compatibilité en temps réel</h3>
+                    <p>L'algorithme calcule votre score de compatibilité au fur et à mesure que vous remplissez le formulaire.</p>
+                    <div class="compatibility-display">
+                        <div class="compatibility-value">0%</div>
+                        <p>Votre score actuel</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>❤️ Votre candidature est traitée avec la plus grande attention ❤️</p>
+            <p class="footer-note">Arthur recevra uniquement les profils les plus compatibles</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
